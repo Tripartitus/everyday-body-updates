@@ -1,19 +1,19 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.2",
-  "versionCode": 10502,
+  "version": "1.5.3",
+  "versionCode": 10503,
   "published": "2026-12-12",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.2.apk",
-    "sha256": "8f67a8db3de4e3ca4331b92708575cda1d53307cb18c22b8eb6262a8dd712865",
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.3.apk",
+    "sha256": "be4842dc0ef6d1125b3f1160b3ff8225064cc7e04045525e3fb9772143fde586",
     "size": 3739813
   },
   "notes": [
-    "The app is now called nutrisum.",
-    "The cards on Today have even spacing."
+    "A small \"Support the developer\" row in Settings opens Buy Me a Coffee in the browser.",
+    "Nothing else changes."
   ],
   "notesSv": [
-    "Appen heter nu nutrisum.",
-    "Korten på Idag har jämna mellanrum."
+    "En liten rad, \"Stöd utvecklaren\", i Inställningar öppnar Buy Me a Coffee i webbläsaren.",
+    "Inget annat ändras."
   ]
 }
