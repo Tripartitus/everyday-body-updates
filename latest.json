@@ -1,21 +1,19 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.1",
-  "versionCode": 10501,
+  "version": "1.5.2",
+  "versionCode": 10502,
   "published": "2026-12-12",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.1.apk",
-    "sha256": "4fddad67fa4c4cae3bc8740db0a56fa23d69e07b5bd80cc41adad9ba8b86a348",
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.2.apk",
+    "sha256": "8f67a8db3de4e3ca4331b92708575cda1d53307cb18c22b8eb6262a8dd712865",
     "size": 3739813
   },
   "notes": [
-    "New Today screen: daily actions, today's chapter, recall and four shortcuts.",
-    "The shopping list has search, a Plan/Shop switch and a bought checklist.",
-    "The Body screen lists the eight systems. The light theme no longer has dark cards."
+    "The app is now called nutrisum.",
+    "The cards on Today have even spacing."
   ],
   "notesSv": [
-    "Ny Idag-skärm: dagliga vanor, dagens kapitel, repetition och fyra genvägar.",
-    "Inköpslistan har sökning, växling mellan Planera och Handla samt en checklista för köpta varor.",
-    "Kropp-skärmen listar de åtta systemen. Ljust temat har inte längre mörka kort."
+    "Appen heter nu nutrisum.",
+    "Korten på Idag har jämna mellanrum."
   ]
 }
