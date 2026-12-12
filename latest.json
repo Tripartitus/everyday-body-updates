@@ -1,21 +1,21 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.0",
-  "versionCode": 10500,
+  "version": "1.5.1",
+  "versionCode": 10501,
   "published": "2026-12-12",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.0.apk",
-    "sha256": "20b5cd80b8240f7be585bbc24bb4b340c02dbacbc41795a12d43d95beda00cb5",
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.1.apk",
+    "sha256": "4fddad67fa4c4cae3bc8740db0a56fa23d69e07b5bd80cc41adad9ba8b86a348",
     "size": 3739813
   },
   "notes": [
-    "New chapter: Fibre, butyrate and yoghurt, with a seven-step visual guide.",
-    "Clearer chapter numbers across the whole manual.",
-    "Better contrast for the step numbers in dark mode."
+    "New Today screen: daily actions, today's chapter, recall and four shortcuts.",
+    "The shopping list has search, a Plan/Shop switch and a bought checklist.",
+    "The Body screen lists the eight systems. The light theme no longer has dark cards."
   ],
   "notesSv": [
-    "Nytt kapitel: Fiber, butyrat och yoghurt, med en visuell guide i sju steg.",
-    "Tydligare kapitelnummer i hela handboken.",
-    "Bättre kontrast för stegnumren i mörkt läge."
+    "Ny Idag-skärm: dagliga vanor, dagens kapitel, repetition och fyra genvägar.",
+    "Inköpslistan har sökning, växling mellan Planera och Handla samt en checklista för köpta varor.",
+    "Kropp-skärmen listar de åtta systemen. Ljust temat har inte längre mörka kort."
   ]
 }
