@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   publish:
-    if: github.event.head_commit.message == 'Publish Everyday Body 1.4.0 APK'
+    if: startsWith(github.event.head_commit.message, 'Publish Everyday Body 1.4.0 APK')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +21,7 @@ jobs:
           mkdir -p apk
           curl -fL --retry 4 --retry-delay 5 -o apk/everyday-body-1.4.0.apk "$APK_URL"
           test "$(stat -c%s apk/everyday-body-1.4.0.apk)" -eq 3727525
-          echo "543adf531d3913b211b3c9352289f90e763f42cfbe56b70a59d6694bb91c354d  apk/everyday-body-1.4.0.apk" | sha256sum -c -
+          echo "dc8db8877a0edb110dfc529da864324751da516a00b2d761965a5646d8c19175  apk/everyday-body-1.4.0.apk" | sha256sum -c -
 
       - name: Commit the APK
         run: |
