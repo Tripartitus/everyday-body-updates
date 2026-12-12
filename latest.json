@@ -1,21 +1,21 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.4.0",
-  "versionCode": 10400,
+  "version": "1.5.0",
+  "versionCode": 10500,
   "published": "2026-12-12",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.4.0.apk",
-    "sha256": "dc8db8877a0edb110dfc529da864324751da516a00b2d761965a5646d8c19175",
-    "size": 3727525
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.0.apk",
+    "sha256": "20b5cd80b8240f7be585bbc24bb4b340c02dbacbc41795a12d43d95beda00cb5",
+    "size": 3739813
   },
   "notes": [
-    "Update checks and install from Settings.",
-    "Correct colours and contrast in the dark and light themes.",
-    "Soft interface sounds, with a switch in Settings."
+    "New chapter: Fibre, butyrate and yoghurt, with a seven-step visual guide.",
+    "Clearer chapter numbers across the whole manual.",
+    "Better contrast for the step numbers in dark mode."
   ],
   "notesSv": [
-    "Uppdateringskontroll och installation i Inställningar.",
-    "Rätta färger och kontrast i mörkt och ljust tema.",
-    "Mjuka gränssnittsljud, med en växel i Inställningar."
+    "Nytt kapitel: Fiber, butyrat och yoghurt, med en visuell guide i sju steg.",
+    "Tydligare kapitelnummer i hela handboken.",
+    "Bättre kontrast för stegnumren i mörkt läge."
   ]
 }
