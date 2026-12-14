@@ -4,19 +4,26 @@ This is the update channel for **nutrisum** (formerly Everyday Body), a small An
 manual for everyday biological health. The repository holds signed APKs and one small JSON
 file. It has no source code, build scripts or signing keys.
 
-**Latest: 1.5.4** — [download the APK](apk/everyday-body-1.5.4.apk)
+**Latest: 1.5.5** — [download the APK](apk/everyday-body-1.5.5.apk)
 
-SHA-256: `8e63b3773bb21bc4c66ecbe89ace78377f0c0df0d4369217bae373024fcf1e52` · 3,748,005 bytes
+SHA-256: `2d842441efcddb22e5a71d927381393b0e9a2ab77ee588f290f13b9668ebd737` · 3,772,581 bytes
 
-**1.5.4 has a new signing key.** Android cannot install it over 1.5.3. Uninstall the old app
-first; saved progress resets. All later builds use the same new key.
+1.5.5 adds Kodexen, a searchable knowledge library with 13 chapters from *Den eviga
+akashiska kodexen*, food tags for nine nutrients, daily habits with reminders, weekly
+counters and a safety page.
 
-## Install 1.5.4 over 1.5.3
+All builds from 1.5.4 on use the same signing key, so 1.5.5 installs over 1.5.4 and keeps
+your saved data.
 
-1. Download the APK on the phone: [everyday-body-1.5.4.apk](apk/everyday-body-1.5.4.apk).
-2. Uninstall nutrisum. Saved progress resets.
-3. Open the downloaded APK. Allow install from your browser or files app if asked.
+## Install 1.5.5 over 1.5.4
+
+1. Download the APK on the phone: [everyday-body-1.5.5.apk](apk/everyday-body-1.5.5.apk).
+2. Open the downloaded APK. Allow install from your browser or files app if asked.
+3. Confirm the update. Saved progress stays.
 4. Open nutrisum.
+
+Coming from 1.5.3 or older? That build used an older key. Uninstall the old app first;
+saved progress then resets.
 
 ## Update from the app (1.5.4 and later)
 
