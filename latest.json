@@ -1,21 +1,21 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.4",
-  "versionCode": 10504,
+  "version": "1.5.5",
+  "versionCode": 10505,
   "published": "2026-12-14",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.4.apk",
-    "sha256": "8e63b3773bb21bc4c66ecbe89ace78377f0c0df0d4369217bae373024fcf1e52",
-    "size": 3748005
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.5.apk",
+    "sha256": "2d842441efcddb22e5a71d927381393b0e9a2ab77ee588f290f13b9668ebd737",
+    "size": 3772581
   },
   "notes": [
-    "New signing key: uninstall the old app first. Saved progress resets.",
-    "New chapters: smoke and vapour (16) and alcohol (17), in English and Swedish.",
-    "A new Exposures group, two new icons and WHO links in the source list."
+    "New Kodex library: 13 chapters from Den eviga akashiska kodexen. Works offline.",
+    "Foods now show tags: sulforaphane, K2, magnesium, B12, zinc and more, with a filter.",
+    "Habits with reminders, weekly counters, scent guide. Installs over 1.5.4, same key."
   ],
   "notesSv": [
-    "Ny signeringsnyckel: avinstallera den gamla appen först. Sparad progress rensas.",
-    "Nya kapitel: rök och aerosol (16) och alkohol (17), på engelska och svenska.",
-    "En ny grupp, Exponeringar, två nya ikoner och WHO-länkar i källistan."
+    "Ny Kodex: 13 kapitel ur Den eviga akashiska kodexen. Fungerar offline.",
+    "Mat visar nu taggar: sulforafan, K2, magnesium, B12, zink med mera. Med filter.",
+    "Vanor med påminnelser, veckoräknare och doftguide. Samma nyckel som 1.5.4."
   ]
 }
