@@ -6,7 +6,7 @@ file. It has no source code, build scripts or signing keys.
 
 **Latest: 1.5.6** — [download the APK](apk/everyday-body-1.5.6.apk)
 
-SHA-256: `0f76846091ed317809cacc6874e43813b9fb012e4608c86e5beeb4051910df3e` · 3,670,181 bytes
+SHA-256: `59b1bd0f8e6ec83953e3fe99cfc57e9504e7df3730310ae0a5b7b378e724bc64` · 3,670,181 bytes
 
 1.5.6 fixes the in-app update download and adds a new app icon: a red heart with a pulse
 on black. In 1.5.5 the download stopped at once, because the update plugin was not
