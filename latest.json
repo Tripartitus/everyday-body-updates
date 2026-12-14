@@ -1,21 +1,19 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.5",
-  "versionCode": 10505,
+  "version": "1.5.6",
+  "versionCode": 10506,
   "published": "2026-12-14",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.5.apk",
-    "sha256": "d083dd9a0e8521f1711a2c52ae18275e3d5c885f935fc63206234ef3281bd0e3",
-    "size": 3772581
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.6.apk",
+    "sha256": "0f76846091ed317809cacc6874e43813b9fb012e4608c86e5beeb4051910df3e",
+    "size": 3670181
   },
   "notes": [
-    "New Kodex library: 13 chapters from Den eviga akashiska kodexen. Works offline.",
-    "Foods now show tags: sulforaphane, K2, magnesium, B12, zinc and more, with a filter.",
-    "Habits with reminders, weekly counters, scent guide. Installs over 1.5.4, same key."
+    "Fixed the in-app update download. It now opens the installer, with a clear reason if it fails.",
+    "New app icon: a red heart with a pulse on black."
   ],
   "notesSv": [
-    "Ny Kodex: 13 kapitel ur Den eviga akashiska kodexen. Fungerar offline.",
-    "Mat visar nu taggar: sulforafan, K2, magnesium, B12, zink med mera. Med filter.",
-    "Vanor med påminnelser, veckoräknare och doftguide. Samma nyckel som 1.5.4."
+    "Uppdateringen hämtas nu i appen. Installationsprogrammet öppnas, med ett tydligt skäl om det misslyckas.",
+    "Ny appikon: ett rött hjärta med puls på svart."
   ]
 }
