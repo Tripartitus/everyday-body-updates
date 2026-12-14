@@ -1,19 +1,19 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.6",
-  "versionCode": 10506,
+  "version": "1.5.7",
+  "versionCode": 10507,
   "published": "2026-12-14",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.6.apk",
-    "sha256": "59b1bd0f8e6ec83953e3fe99cfc57e9504e7df3730310ae0a5b7b378e724bc64",
-    "size": 3670181
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.7.apk",
+    "sha256": "d718d7eaa7b9b4aaeab0a2d790e7760878d4dec5bc794ed64597a8aa4116e267",
+    "size": 4690365
   },
   "notes": [
-    "Fixed the in-app update download. It now opens the installer, with a clear reason if it fails.",
-    "New app icon: a red heart with a pulse on black."
+    "New icon: the heart has a soft shadow and a warm glow.",
+    "The background is a deep, flowing surface, no longer flat black."
   ],
   "notesSv": [
-    "Uppdateringen hämtas nu i appen. Installationsprogrammet öppnas, med ett tydligt skäl om det misslyckas.",
-    "Ny appikon: ett rött hjärta med puls på svart."
+    "Ny ikon: hjärtat har en mjuk skugga och en varm glöd.",
+    "Bakgrunden är en djup, flytande yta, inte längre helsvart."
   ]
 }
