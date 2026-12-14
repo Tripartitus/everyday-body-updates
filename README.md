@@ -4,15 +4,21 @@ This is the update channel for **nutrisum** (formerly Everyday Body), a small An
 manual for everyday biological health. The repository holds signed APKs and one small JSON
 file. It has no source code, build scripts or signing keys.
 
-**Latest: 1.5.3** — [download the APK](apk/everyday-body-1.5.3.apk)
+**Latest: 1.5.4** — [download the APK](apk/everyday-body-1.5.4.apk)
 
-SHA-256: `be4842dc0ef6d1125b3f1160b3ff8225064cc7e04045525e3fb9772143fde586` · 3,739,813 bytes
+SHA-256: `8e63b3773bb21bc4c66ecbe89ace78377f0c0df0d4369217bae373024fcf1e52` · 3,748,005 bytes
 
-This is the same file as `everyday-body-1.5.3.apk` in the
-[nutrisum release v1.5.3](https://github.com/Tripartitus/nutrisum/releases/tag/v1.5.3).
-The app reads this repository, so the newest APK is always copied here too.
+**1.5.4 has a new signing key.** Android cannot install it over 1.5.3. Uninstall the old app
+first; saved progress resets. All later builds use the same new key.
 
-## Update from the app
+## Install 1.5.4 over 1.5.3
+
+1. Download the APK on the phone: [everyday-body-1.5.4.apk](apk/everyday-body-1.5.4.apk).
+2. Uninstall nutrisum. Saved progress resets.
+3. Open the downloaded APK. Allow install from your browser or files app if asked.
+4. Open nutrisum.
+
+## Update from the app (1.5.4 and later)
 
 1. Open **Settings → App updates**.
 2. Tap **Check for updates**.
@@ -27,8 +33,8 @@ downloads the APK, checks the SHA-256 and opens the Android installer. No store 
 - `latest.json` — current version, APK link, size, checksum and short notes in English and Swedish.
 - `apk/` — signed release APKs. Each new version gets a new file name.
 
-Every APK is signed with the same key as the earlier builds, so a new version installs
-over the old one and keeps the saved data. Android rejects any build that is not signed
-with that key. The app package stays `com.everydaybody.app`.
+Every APK from 1.5.4 on is signed with the same key, so a new version installs over the old one
+and keeps the saved data. Android rejects any build that is not signed with that key. The app
+package stays `com.everydaybody.app`.
 
 Made by Cabelotus.
