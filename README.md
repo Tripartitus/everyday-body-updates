@@ -6,7 +6,7 @@ file. It has no source code, build scripts or signing keys.
 
 **Latest: 1.5.5** — [download the APK](apk/everyday-body-1.5.5.apk)
 
-SHA-256: `2d842441efcddb22e5a71d927381393b0e9a2ab77ee588f290f13b9668ebd737` · 3,772,581 bytes
+SHA-256: `d083dd9a0e8521f1711a2c52ae18275e3d5c885f935fc63206234ef3281bd0e3` · 3,772,581 bytes
 
 1.5.5 adds Kodexen, a searchable knowledge library with 13 chapters from *Den eviga
 akashiska kodexen*, food tags for nine nutrients, daily habits with reminders, weekly
