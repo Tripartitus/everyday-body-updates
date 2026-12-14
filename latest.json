@@ -1,19 +1,21 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.3",
-  "versionCode": 10503,
-  "published": "2026-12-12",
+  "version": "1.5.4",
+  "versionCode": 10504,
+  "published": "2026-12-14",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.3.apk",
-    "sha256": "be4842dc0ef6d1125b3f1160b3ff8225064cc7e04045525e3fb9772143fde586",
-    "size": 3739813
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.4.apk",
+    "sha256": "8e63b3773bb21bc4c66ecbe89ace78377f0c0df0d4369217bae373024fcf1e52",
+    "size": 3748005
   },
   "notes": [
-    "A small \"Support the developer\" row in Settings opens Buy Me a Coffee in the browser.",
-    "Nothing else changes."
+    "New signing key: uninstall the old app first. Saved progress resets.",
+    "New chapters: smoke and vapour (16) and alcohol (17), in English and Swedish.",
+    "A new Exposures group, two new icons and WHO links in the source list."
   ],
   "notesSv": [
-    "En liten rad, \"Stöd utvecklaren\", i Inställningar öppnar Buy Me a Coffee i webbläsaren.",
-    "Inget annat ändras."
+    "Ny signeringsnyckel: avinstallera den gamla appen först. Sparad progress rensas.",
+    "Nya kapitel: rök och aerosol (16) och alkohol (17), på engelska och svenska.",
+    "En ny grupp, Exponeringar, två nya ikoner och WHO-länkar i källistan."
   ]
 }
