@@ -51,4 +51,8 @@ Every APK from 1.5.4 on is signed with the same key, so a new version installs o
 and keeps the saved data. Android rejects any build that is not signed with that key. The app
 package stays `com.everydaybody.app`.
 
+## Support
+
 Made by Cabelotus.
+
+Support the work: https://buymeacoffee.com/cabelotus
