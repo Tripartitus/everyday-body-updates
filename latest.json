@@ -1,21 +1,21 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.8",
-  "versionCode": 10508,
+  "version": "1.5.9",
+  "versionCode": 10509,
   "published": "2026-12-16",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.8.apk",
-    "sha256": "dfc0486203022a124aa241b9e6b1809379e30878c8785f2afd5a87b53d9424cc",
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.9.apk",
+    "sha256": "9bdd11c3cbc8d80cba1333c792396ffc8b5013d1a62a04e1ccb7498292a1f116",
     "size": 4702653
   },
   "notes": [
-    "New Pulse scan: measure your heart rate with the rear camera and flash.",
-    "Live pulse wave, a 30-second result and saved history.",
-    "Works offline. No new permission until you start a scan."
+    "A heart on the scan screen now beats in time with your pulse.",
+    "The beat follows your pulse rate and stops when the signal is weak.",
+    "The 1.5.8 pulse scan, history and saved readings work as before."
   ],
   "notesSv": [
-    "Ny pulsmätning: mät din puls med bakre kameran och blixten.",
-    "Live pulsform, ett resultat efter 30 sekunder och sparad historik.",
-    "Fungerar offline. Ingen ny behörighet förrän du startar en mätning."
+    "Ett hjärta på mätningsskärmen slår nu i takt med din puls.",
+    "Slagen följer din pulsfrekvens och stannar när signalen är svag.",
+    "Pulsmätningen från 1.5.8, historiken och sparade mätningar fungerar som förut."
   ]
 }
