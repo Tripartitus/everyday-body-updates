@@ -4,9 +4,13 @@ This is the update channel for **nutrisum** (formerly Everyday Body), a small An
 manual for everyday biological health. The repository holds signed APKs and one small JSON
 file. It has no source code, build scripts or signing keys.
 
-**Latest: 1.5.8** — [download the APK](apk/everyday-body-1.5.8.apk)
+**Latest: 1.5.9** — [download the APK](apk/everyday-body-1.5.9.apk)
 
-SHA-256: `dfc0486203022a124aa241b9e6b1809379e30878c8785f2afd5a87b53d9424cc` · 4,702,653 bytes
+SHA-256: `9bdd11c3cbc8d80cba1333c792396ffc8b5013d1a62a04e1ccb7498292a1f116` · 4,702,653 bytes
+
+1.5.9 adds a heart on the pulse scan screen that beats with the pulse the camera detects.
+Each beat lines up with the pulse wave on screen, follows the pulse rate shown in the app,
+and stops when the signal becomes weak or noisy. Everything from 1.5.8 works as before.
 
 1.5.8 adds a pulse scan: put your fingertip over the rear camera and flash, hold still for
 30 seconds and read your pulse as beats per minute with a quality label. Good and fair
@@ -22,15 +26,15 @@ stopped at once, because the update plugin was not registered with the app shell
 **Coming from 1.5.5 or older?** Install the new APK by hand one time. The in-app download in
 1.5.5 does not work. From 1.5.6 on, Settings → App updates downloads and installs normally.
 
-All builds from 1.5.4 on use the same signing key, so 1.5.8 installs over older versions and
+All builds from 1.5.4 on use the same signing key, so 1.5.9 installs over older versions and
 keeps your saved data.
 
-## Install 1.5.8 by hand
+## Install 1.5.9 by hand
 
-1. Download the APK on the phone: [everyday-body-1.5.8.apk](apk/everyday-body-1.5.8.apk).
+1. Download the APK on the phone: [everyday-body-1.5.9.apk](apk/everyday-body-1.5.9.apk).
 2. Open the downloaded APK. Allow install from your browser or files app if asked.
 3. Confirm the update. Saved progress stays.
-4. Open nutrisum. Tap the pulse card on Today to try the scan.
+4. Open nutrisum. Tap the pulse card on Today and tap Start scan to see the heart beat with your pulse.
 
 Coming from 1.5.3 or older? That build used an older key. Uninstall the old app first;
 saved progress then resets.
