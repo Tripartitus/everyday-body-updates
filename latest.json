@@ -1,19 +1,21 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.7",
-  "versionCode": 10507,
-  "published": "2026-12-14",
+  "version": "1.5.8",
+  "versionCode": 10508,
+  "published": "2026-12-16",
   "apk": {
-    "url": "https://raw.githubusercontent.com/cabelotus/everyday-body-updates/main/apk/everyday-body-1.5.7.apk",
-    "sha256": "d718d7eaa7b9b4aaeab0a2d790e7760878d4dec5bc794ed64597a8aa4116e267",
-    "size": 4690365
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.8.apk",
+    "sha256": "dfc0486203022a124aa241b9e6b1809379e30878c8785f2afd5a87b53d9424cc",
+    "size": 4702653
   },
   "notes": [
-    "New icon: the heart has a soft shadow and a warm glow.",
-    "The background is a deep, flowing surface, no longer flat black."
+    "New Pulse scan: measure your heart rate with the rear camera and flash.",
+    "Live pulse wave, a 30-second result and saved history.",
+    "Works offline. No new permission until you start a scan."
   ],
   "notesSv": [
-    "Ny ikon: hjärtat har en mjuk skugga och en varm glöd.",
-    "Bakgrunden är en djup, flytande yta, inte längre helsvart."
+    "Ny pulsmätning: mät din puls med bakre kameran och blixten.",
+    "Live pulsform, ett resultat efter 30 sekunder och sparad historik.",
+    "Fungerar offline. Ingen ny behörighet förrän du startar en mätning."
   ]
 }
