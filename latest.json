@@ -1,21 +1,23 @@
 {
   "schema": "everyday-body/1",
-  "version": "1.5.9",
-  "versionCode": 10509,
-  "published": "2026-12-16",
+  "version": "1.6.0",
+  "versionCode": 10600,
+  "published": "2026-12-17",
   "apk": {
-    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.5.9.apk",
-    "sha256": "9bdd11c3cbc8d80cba1333c792396ffc8b5013d1a62a04e1ccb7498292a1f116",
-    "size": 4702653
+    "url": "https://raw.githubusercontent.com/Tripartitus/everyday-body-updates/main/apk/everyday-body-1.6.0.apk",
+    "sha256": "7a15e2223870badfc6b171252a87aa9c1bd9dd8709729a51aeaa44c5f9f30c90",
+    "size": 4727229
   },
   "notes": [
-    "A heart on the scan screen now beats in time with your pulse.",
-    "The beat follows your pulse rate and stops when the signal is weak.",
-    "The 1.5.8 pulse scan, history and saved readings work as before."
+    "Two new Manual chapters: polyphenols and mushroom compounds, and the human fibrinolytic system.",
+    "Clear safety warnings: food and supplements do not dissolve a blood clot or treat cancer. A suspected clot needs urgent medical assessment.",
+    "Swedish mushroom names, an example weekly food pattern, full sources, references and a glossary.",
+    "Everything from 1.5.9 works as before: pulse scan, heart beat, history and app updates."
   ],
   "notesSv": [
-    "Ett hjärta på mätningsskärmen slår nu i takt med din puls.",
-    "Slagen följer din pulsfrekvens och stannar när signalen är svag.",
-    "Pulsmätningen från 1.5.8, historiken och sparade mätningar fungerar som förut."
+    "Två nya kapitel i handboken: polyfenoler och svampämnen samt det mänskliga fibrinolytiska systemet.",
+    "Tydliga säkerhetsråd: mat och tillskott löser inte upp en blodpropp eller behandlar cancer. En misstänkt propp kräver akut medicinsk bedömning.",
+    "Svenska svampnamn, ett exempel på veckans mat, källor, referenser och ordlista.",
+    "Allt från 1.5.9 fungerar som förut: pulsmätning, slående hjärta, historik och uppdateringar."
   ]
 }
